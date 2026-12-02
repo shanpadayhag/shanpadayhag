@@ -82,6 +82,14 @@ I plan deliberately before writing code: I work out what a feature actually need
 
 <table>
   <tr>
+    <td colspan="2">
+      <h2>DaiBX</h2>
+      <p>A planner with nested tasks, a board, and a calendar whose events link back to tasks and cards, plus time tracking and automatic scheduling. Invite-only sign-up with a required authenticator app, built to OWASP ASVS 5.0 Level 2.</p>
+      <p><strong>Rust | Axum | AWS Lambda | PostgreSQL | Supabase | Next.js | Vercel</strong></p>
+      <a href="https://dai-bx.vercel.app/">Visit the app</a> · <a href="https://github.com/shanpadayhag/dai-bx-api">API source</a> · <a href="https://github.com/shanpadayhag/dai-bx-web">Web source</a> · <a href="https://shanpadayhag.github.io/blog/checking-daibx-against-asvs/">Read the security note</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3>Savings Tracker</h3>
       <p>Local-first finance app built around transaction ledgers, reconciliation, reports, and denormalized read models.</p>
@@ -90,8 +98,8 @@ I plan deliberately before writing code: I work out what a feature actually need
     </td>
     <td width="50%">
       <h3>Study Aid</h3>
-      <p>Offline study tool with rich cards, attachment management, backups, migrations, and spaced-repetition scheduling.</p>
-      <p><strong>Astro | SolidJS | TypeScript | IndexedDB</strong></p>
+      <p>Local-first study tool with Markdown cards, deduplicated file attachments, backups, and FSRS spaced-repetition scheduling.</p>
+      <p><strong>Next.js | React | TypeScript | IndexedDB</strong></p>
       <a href="https://github.com/shanpadayhag/study-aid">View repository</a>
     </td>
   </tr>
